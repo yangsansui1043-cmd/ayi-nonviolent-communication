@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ayi Nonviolent Communication"
+  short_description: "NVC toolkit for difficult conversations."
+  default_prompt: "Use $ayi-nonviolent-communication to rewrite this message with Nonviolent Communication."

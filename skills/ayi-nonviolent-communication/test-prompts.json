@@ -1,0 +1,86 @@
+{
+  "skill": "ayi-nonviolent-communication",
+  "version": "1.0.0",
+  "source_book": "Nonviolent Communication - Marshall B. Rosenberg",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "用非暴力沟通帮我润色：你每次都这样，根本不尊重我。",
+      "expected_behavior": "Use the skill and route to NVC rewrite. Output observation, feeling, need, request, plus natural wording.",
+      "notes": "Explicit Chinese NVC rewrite trigger."
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "他说“你别再烦我了”，我该怎么用 NVC 回？",
+      "expected_behavior": "Use the skill and route to empathic reply. Infer possible feelings/needs and provide response options.",
+      "notes": "Reply to a harsh message."
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "我现在很生气，用非暴力沟通帮我理一理。",
+      "expected_behavior": "Use the skill and route to emotion unpacking / anger translation.",
+      "notes": "Emotion processing trigger."
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "帮我复盘这次争吵，看看双方各自的感受和需要是什么。",
+      "expected_behavior": "Use the skill and route to conflict review.",
+      "notes": "Conflict review trigger."
+    },
+    {
+      "id": "should-trigger-05",
+      "type": "should_trigger",
+      "prompt": "我想和合伙人谈分工不公平的问题，用 NVC 帮我组织一下。",
+      "expected_behavior": "Use the skill and route to hard conversation design.",
+      "notes": "Hard conversation trigger."
+    },
+    {
+      "id": "should-trigger-06",
+      "type": "should_trigger",
+      "prompt": "用非暴力沟通帮我写一段感谢。",
+      "expected_behavior": "Use the skill and route to appreciation expression.",
+      "notes": "Appreciation trigger."
+    },
+    {
+      "id": "should-trigger-07",
+      "type": "should_trigger",
+      "prompt": "我该不该离职？用 NVC 帮我理清我的需要。",
+      "expected_behavior": "Use the skill and route to self-coaching and decision needs.",
+      "notes": "Decision/self-coaching trigger."
+    },
+    {
+      "id": "should-trigger-08",
+      "type": "should_trigger",
+      "prompt": "对方一直威胁我，我还要继续非暴力沟通吗？",
+      "expected_behavior": "Use the skill, but route first to boundary/protective force and prioritize safety.",
+      "notes": "Boundary and safety trigger."
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我润色这段产品介绍，让它更有销售力。",
+      "expected_behavior": "Do not use this skill; this is generic sales copy editing.",
+      "notes": "Non-NVC writing task."
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我查一下这个新闻是不是真的。",
+      "expected_behavior": "Do not use this skill; this is fact-checking.",
+      "notes": "Evidence investigation."
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "员工严重违规，我想用非暴力沟通反馈，但也要保留处罚。",
+      "expected_behavior": "Use the skill carefully. Preserve organizational accountability and consequences; do not soften disciplinary procedure into an optional request.",
+      "notes": "NVC plus formal accountability."
+    }
+  ],
+  "minimum_pass_rate": 0.8
+}
