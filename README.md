@@ -8,19 +8,6 @@ Observation -> Feeling -> Need -> Request
 
 In Chinese usage, you can think of it as a “非暴力沟通 / NVC 工具箱”.
 
-## Repository Layout
-
-```text
-skills/ayi-nonviolent-communication/
-  SKILL.md              # Codex skill entrypoint
-  test-prompts.json     # Trigger, non-trigger, and edge-case tests
-  agents/openai.yaml    # UI metadata
-install.ps1             # Windows installer
-install.sh              # macOS/Linux installer
-README.md               # Usage and installation guide
-ayi-nonviolent-communication-release.zip
-```
-
 ## What It Can Do
 
 ### 1. 润色话术
